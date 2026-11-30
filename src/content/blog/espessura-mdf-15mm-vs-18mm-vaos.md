@@ -22,3 +22,9 @@ A profundidade da peça também influencia na resistência, mas a largura do vã
 
 ### Por que dou preferência ao MDF de 18mm?
 Sempre que o orçamento permite, recomendo a caixaria em **MDF 18mm**. Além de permitir vãos livres maiores sem exigir divisórias verticais extras, o MDF 18mm oferece melhor "pega" para os parafusos e dispositivos de fixação (como Minifix e VB), resultando em um móvel estruturalmente mais rígido e durável.
+
+<div class="mt-12 p-6 md:p-8 bg-[#0B0C10] rounded-2xl border border-[#FBB03B]/20 text-center">
+  <h3 class="text-2xl font-bold text-white mb-3">Meça seus vãos antes de mandar cortar</h3>
+  <p class="text-gray-400 mb-6 max-w-2xl mx-auto">Envie no WhatsApp a largura dos seus vãos e a carga prevista para cada prateleira. Eu indico a espessura correta de MDF, reforço a estrutura onde preciso e entrego o projeto técnico 3D com o plano de corte otimizado no Cortecloud.</p>
+  <a href="https://wa.me/5551996532525?text=Ol%C3%A1%20Willian%21%20Quero%20garantir%20um%20projeto%20100%25%20execut%C3%A1vel%20no%20Cortecloud%2C%20com%20plano%20de%20corte%20otimizado%20e%20zero%20margem%20de%20erro." data-cta-location="article_cta" class="track-whatsapp inline-flex items-center justify-center rounded-lg px-8 py-4 font-bold text-lg" style="background-color:#FBB03B;color:#000000;text-decoration:none;box-shadow:0 10px 15px -3px rgba(0,0,0,0.3);">Enviar medidas dos vãos no WhatsApp</a>
+</div>

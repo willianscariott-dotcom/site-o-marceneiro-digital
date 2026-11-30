@@ -31,6 +31,6 @@ Nesta etapa do Método SIM (Sistema de Marcenaria Inteligente), refinamos a inte
 
 ### Acompanhe a Série Completa (Topic Cluster)
 
-- **Aula 1:** [Como preparar o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud)
-- **Aula 2:** [Detalhamento Técnico no LayOut](/blog/detalhamento-layout-projeto-anti-erro)
-- **Aula 3:** [Cotas e Instruções para Ferragens Especiais](/blog/cotas-instrucoes-layout-ferragens) (Você está aqui)
+- **Aula 1:** [Como preparar o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud/)
+- **Aula 2:** [Detalhamento Técnico no LayOut](/blog/detalhamento-layout-projeto-anti-erro/)
+- **Aula 3:** [Cotas e Instruções para Ferragens Especiais](/blog/cotas-instrucoes-layout-ferragens/) (Você está aqui)

@@ -31,6 +31,6 @@ No Método SIM (Sistema de Marcenaria Inteligente), eu utilizo padrões rígidos
 
 ### Acompanhe a Série Completa (Topic Cluster)
 
-- **Aula 1:** [Como preparar o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud)
-- **Aula 2:** [Detalhamento Técnico no LayOut](/blog/detalhamento-layout-projeto-anti-erro) (Você está aqui)
+- **Aula 1:** [Como preparar o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud/)
+- **Aula 2:** [Detalhamento Técnico no LayOut](/blog/detalhamento-layout-projeto-anti-erro/) (Você está aqui)
 - **Aula 3:** Como Sinalizar Ferragens e Gabinetes no LayOut

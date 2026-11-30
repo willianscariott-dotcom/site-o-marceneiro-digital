@@ -40,4 +40,4 @@ A engenharia anti-erro que aplico em todos os projetos envolve多重 verificaç�
 
 Quer entender todos os detalhes do Método SIM (Sistema de Marcenaria Inteligente) e como aplicá-los no seu projeto? Acesse agora o guia completo:
 
-👉 **[Guia Completo de Marcenaria 4.0](/blog/guia-marcenaria-4-0)**
+👉 **[Guia Completo de Marcenaria 4.0](/blog/guia-marcenaria-4-0/)**

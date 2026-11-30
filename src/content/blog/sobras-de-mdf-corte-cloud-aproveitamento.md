@@ -21,3 +21,9 @@ Através de ajustes finos de dimensões e da reestruturação de módulos antes 
 A diferença entre um desenho amador e um projeto com otimização manual pode **eliminar de 1 a 3 chapas inteiras de MDF** no orçamento final de uma residência.
 
 Embora poucas centrais trabalhem hoje com o fracionamento de chapas para padrões específicos, a melhor estratégia de economia continua sendo o planejamento que zera o desperdício ainda na tela do computador.
+
+<div class="mt-12 p-6 md:p-8 bg-[#0B0C10] rounded-2xl border border-[#FBB03B]/20 text-center">
+  <h3 class="text-2xl font-bold text-white mb-3">Quando sobra MDF, o projeto ainda pode melhorar</h3>
+  <p class="text-gray-400 mb-6 max-w-2xl mx-auto">Envie no WhatsApp a sua lista de peças ou o projeto que você já tem. Eu reviso as dimensões, reorganizo os módulos e devolvo o plano de corte otimizado no Cortecloud para reduzir sobras e eliminar chapas desnecessárias do orçamento.</p>
+  <a href="https://wa.me/5551996532525?text=Ol%C3%A1%20Willian%21%20Quero%20garantir%20um%20projeto%20100%25%20execut%C3%A1vel%20no%20Cortecloud%2C%20com%20plano%20de%20corte%20otimizado%20e%20zero%20margem%20de%20erro." data-cta-location="article_cta" class="track-whatsapp inline-flex items-center justify-center rounded-lg px-8 py-4 font-bold text-lg" style="background-color:#FBB03B;color:#000000;text-decoration:none;box-shadow:0 10px 15px -3px rgba(0,0,0,0.3);">Enviar lista de peças no WhatsApp</a>
+</div>

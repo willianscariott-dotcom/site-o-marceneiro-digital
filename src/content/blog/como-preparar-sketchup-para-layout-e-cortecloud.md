@@ -35,6 +35,6 @@ Para módulos como gabinetes de banheiro, removemos as frentes e sinalizamos os 
 
 ### Acompanhe a Série Completa (Topic Cluster)
 
-- **Aula 1:** [Preparando o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud) (Você está aqui)
+- **Aula 1:** [Preparando o SketchUp para o LayOut](/blog/como-preparar-sketchup-para-layout-e-cortecloud/) (Você está aqui)
 - **Aula 2:** O Detalhamento Técnico de Montagem Perfeito no LayOut
 - **Aula 3:** Como Sinalizar Ferragens e Gabinetes no LayOut

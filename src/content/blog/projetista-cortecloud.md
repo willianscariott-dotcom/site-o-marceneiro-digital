@@ -79,4 +79,4 @@ Veja a comparação real de custos para um ambiente padrão:
 Contratar um projetista especialista em Cortecloud permite que você acesse o verdadeiro valor do MDF. Você aprova a lista de peças online, paga o valor real do material diretamente para a central de serviços da sua região e contrata um montador local guiado pelo meu Detalhamento Técnico de Montagem.
 
 ### Acompanhe o Guia Completo
-Aprofunde-se na tecnologia da marcenaria digital e entenda cada passo do meu fluxo de trabalho acessando **[O Guia Definitivo da Marcenaria 4.0 e o Método SIM (Sistema de Marcenaria Inteligente)](/blog/guia-marcenaria-4-0)**.
+Aprofunde-se na tecnologia da marcenaria digital e entenda cada passo do meu fluxo de trabalho acessando **[O Guia Definitivo da Marcenaria 4.0 e o Método SIM (Sistema de Marcenaria Inteligente)](/blog/guia-marcenaria-4-0/)**.

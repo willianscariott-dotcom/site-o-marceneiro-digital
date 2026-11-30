@@ -13,7 +13,9 @@ const {
   categoryLabel = '',
 } = Astro.props;
 
-const shareUrl = url || Astro.url.href;
+const shareUrlObject = new URL(url || Astro.url.href, Astro.site);
+if (!shareUrlObject.pathname.endsWith('/')) shareUrlObject.pathname += '/';
+const shareUrl = shareUrlObject.href;
 const shareCover = coverImage.trim() || '/og-image.png';
 const whatsappHref = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${title} ${shareUrl}`)}`;
 
@@ -67,6 +69,7 @@ const storyFilename = `story-${storySlug || 'conteudo'}.jpg`;
       href={whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
+      data-cta-location="article_share"
       class="inline-flex items-center gap-2 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-300 transition-colors hover:border-emerald-400/60 hover:bg-emerald-500/20"
       aria-label="Compartilhar no WhatsApp"
     >
