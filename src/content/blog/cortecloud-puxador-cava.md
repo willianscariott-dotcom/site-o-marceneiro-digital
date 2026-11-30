@@ -18,7 +18,7 @@ A usinagem de puxadores tipo cava em frentes de MDF é um dos acabamentos mais p
 
 O puxador cava é um dos acabamentos mais elegantes para móveis planejados. Ao invés de instalar puxadores salientes, cria-se um recorte na própria porta do móvel que funciona como um pega-mão, proporcionando um visual limpo, minimalista e contemporâneo.
 
-No entanto, a produção desse detalhe apresenta uma limitação na terceirização de serviços. Diferente de furações padrão para dobradiças ou dispositivos de montagem (que você envia facilmente pelo plugin Hellomob), o puxador cava exige a passagem de uma fresa específica para usinar a borda da peça. O problema é que a maioria das centrais CNC no Cortecloud não oferece esse serviço em seu portfólio padrão, seja por não possuírem a fresa específica na máquina, ou pelo alto risco de danificar o acabamento das frentes durante a usinagem em lote.
+No entanto, a produção desse detalhe apresenta uma limitação na terceirização de serviços. Diferente de furações padrão para dobradiças ou dispositivos de montagem (que você envia facilmente pelo plugin Hellomob), o puxador cava exige a passagem de uma fresa específica para usinar a borda da peça. O problema é que a maioria das centrais CNC no Cortecloud não oferece esse serviço em seu portfólio padrão, seja por não possuírem a fresa específica na máquina, ou pelo alto risco de danificar o acabamento das frentes durante a usinagem em lote. Essas decisões fazem parte da atuação de um [projetista Cortecloud](/blog/projetista-cortecloud), que parametriza furações e usinagens antes do envio à central.
 
 Então, se o Cortecloud não faz a cava, como os marceneiros e projetistas entregam esse resultado para o cliente? Você tem três opções práticas:
 
